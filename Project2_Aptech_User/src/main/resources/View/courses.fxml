@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="rootPane" prefHeight="768.0" prefWidth="1024.0" spacing="20.0"
+      styleClass="root-pane"
+      stylesheets="@/Css/global.css, @/Css/courses.css"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.controller.CoursesController">
+
+    <children>
+        <fx:include fx:id="header" source="header.fxml" />
+
+        <HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-padding: 0 30;">
+            <HBox fx:id="chipsContainer" spacing="10.0" alignment="CENTER_LEFT"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Danh mục khác:" style="-fx-text-fill: #718096; -fx-font-weight: bold;"/>
+                <ComboBox fx:id="categoryComboBox" promptText="Chọn danh mục..."
+                          styleClass="modern-combo-box" prefWidth="180"/>
+            </HBox>
+        </HBox>
+
+        <ScrollPane fx:id="mainScrollPane" fitToWidth="true" vbarPolicy="AS_NEEDED" hbarPolicy="NEVER"
+                    style="-fx-background-color: transparent; -fx-background: transparent;"
+                    VBox.vgrow="ALWAYS">
+            <content>
+                <FlowPane fx:id="coursesContainer"
+                          hgap="20.0" vgap="20.0"
+                          prefWrapLength="1100.0"
+                          style="-fx-padding: 10 30 30 30;">
+                </FlowPane>
+            </content>
+        </ScrollPane>
+    </children>
+</VBox>

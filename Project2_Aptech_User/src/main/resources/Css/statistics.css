@@ -1,0 +1,246 @@
+
+
+
+
+.statistics-page {
+    -fx-padding: 30 40;
+    -fx-spacing: 30;
+    -fx-background-color: transparent;
+}
+
+
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 10, 0, 0, 4);
+    -fx-padding: 20;
+    -fx-min-width: 220;
+}
+
+
+.card-blue {
+    -fx-background-color: linear-gradient(to bottom right, #3B82F6, #2563EB);
+}
+.card-green {
+    -fx-background-color: linear-gradient(to bottom right, #10B981, #059669);
+}
+.card-purple {
+    -fx-background-color: linear-gradient(to bottom right, #8B5CF6, #7C3AED);
+}
+.card-orange {
+    -fx-background-color: linear-gradient(to bottom right, #F59E0B, #D97706);
+}
+
+.stat-value {
+    -fx-font-size: 32px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white;
+}
+
+.stat-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+}
+
+.stat-icon {
+    -fx-font-size: 24px;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+}
+
+
+.chart-container {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 10, 0, 0, 4);
+    -fx-padding: 20;
+}
+
+.chart-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+    -fx-padding: 0 0 10 0;
+}
+
+
+
+.chart {
+    -fx-padding: 10;
+    -fx-background-color: transparent;
+}
+.chart-content {
+    -fx-padding: 10;
+}
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+
+.axis {
+    -fx-tick-label-fill: #64748B;
+    -fx-font-size: 11px;
+}
+.axis-label {
+    -fx-text-fill: #64748B;
+}
+
+
+.default-color0.chart-bar { -fx-bar-fill: #3B82F6; }
+.default-color1.chart-bar { -fx-bar-fill: #10B981; }
+.default-color2.chart-bar { -fx-bar-fill: #F59E0B; }
+
+
+.chart-legend {
+    -fx-background-color: transparent;
+}
+.chart-legend-item-symbol {
+    -fx-background-radius: 4;
+}
+.chart-legend-item {
+    -fx-text-fill: #475569;
+}
+
+
+
+
+
+.dark-theme .chart-container {
+    -fx-background-color: #1E293B; 
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+}
+
+.dark-theme .chart-title {
+    -fx-text-fill: #F8FAFC;
+}
+
+.dark-theme .axis {
+    -fx-tick-label-fill: #CBD5E1;
+}
+.dark-theme .chart-legend-item {
+    -fx-text-fill: #CBD5E1;
+}
+
+
+
+
+
+.dark-theme .chart-container {
+    -fx-background-color: #1E293B; 
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+}
+
+.dark-theme .chart-title {
+    -fx-text-fill: #F8FAFC; 
+}
+
+
+
+.dark-theme .axis {
+    -fx-tick-label-fill: #CBD5E1; 
+}
+
+.dark-theme .axis-label {
+    -fx-text-fill: #E2E8F0;
+}
+
+.dark-theme .chart-vertical-grid-lines,
+.dark-theme .chart-horizontal-grid-lines {
+    -fx-stroke: #334155;
+}
+
+
+
+.dark-theme .chart-legend-item {
+    -fx-text-fill: #E2E8F0 !important; 
+}
+
+.dark-theme .chart-pie-label {
+    -fx-fill: #F8FAFC;
+    -fx-font-weight: bold;
+}
+
+.dark-theme .chart-pie-label-line {
+    -fx-stroke: #64748B;
+}
+
+
+.dark-theme .chart-plot-background {
+    -fx-background-color: transparent;
+}
+.dark-theme .chart-content {
+    -fx-background-color: transparent;
+}
+
+
+
+
+
+
+
+.chart-title {
+    -fx-text-fill: #1E293B; 
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.axis {
+    -fx-tick-label-fill: #64748B; 
+    -fx-font-size: 11px;
+}
+
+.axis-label {
+    -fx-text-fill: #64748B; 
+}
+
+.chart-legend-item {
+    -fx-text-fill: #475569 !important; 
+}
+
+.chart-pie-label {
+    -fx-fill: #334155; 
+    -fx-font-weight: bold;
+}
+
+
+.chart-plot-background, .chart-content {
+    -fx-background-color: transparent;
+}
+
+
+
+.dark-theme .chart-container {
+    -fx-background-color: #1E293B; 
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+}
+
+.dark-theme .chart-title {
+    -fx-text-fill: #F8FAFC; 
+}
+
+
+.dark-theme .axis {
+    -fx-tick-label-fill: #CBD5E1;
+}
+.dark-theme .axis-label {
+    -fx-text-fill: #E2E8F0;
+}
+
+
+.dark-theme .chart-legend-item {
+    -fx-text-fill: #E2E8F0 !important;
+}
+
+
+.dark-theme .chart-pie-label {
+    -fx-fill: #F8FAFC;
+}
+.dark-theme .chart-pie-label-line {
+    -fx-stroke: #64748B;
+}
+
+
+.dark-theme .chart-vertical-grid-lines,
+.dark-theme .chart-horizontal-grid-lines {
+    -fx-stroke: #334155;
+}

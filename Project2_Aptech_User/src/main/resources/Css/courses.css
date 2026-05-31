@@ -1,0 +1,188 @@
+.root {
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.root-pane {
+    -fx-background-color: #F8FAFC;
+}
+
+.scroll-pane,
+.scroll-pane>.viewport {
+    -fx-background-color: transparent;
+}
+
+
+
+
+
+
+.modern-header {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.05), 15, 0.1, 0, 2);
+    -fx-border-color: transparent transparent #EDF2F7 transparent;
+    -fx-border-width: 1;
+    -fx-padding: 15 30;
+}
+
+.header-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1A202C;
+}
+
+.header-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #718096;
+    -fx-font-weight: 500;
+}
+
+
+.modern-search-bar {
+    -fx-background-color: #F7FAFC;
+    -fx-background-radius: 12;
+    -fx-padding: 8 15;
+    -fx-border-color: transparent;
+    -fx-border-radius: 12;
+}
+
+.modern-search-bar:hover {
+    -fx-background-color: #EDF2F7;
+    -fx-border-color: #E2E8F0;
+}
+
+.search-field-transparent {
+    -fx-background-color: transparent;
+    -fx-prompt-text-fill: #A0AEC0;
+    -fx-text-fill: #2D3748;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+}
+
+
+.btn-icon-gray {
+    -fx-background-color: transparent;
+    -fx-text-fill: #718096;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-padding: 8;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+}
+
+.btn-icon-gray:hover {
+    -fx-background-color: #EDF2F7;
+    -fx-text-fill: #2D3748;
+}
+
+
+
+
+.filter-chip {
+    -fx-background-color: #F8FAFC;
+    -fx-text-fill: #64748B;
+    -fx-background-radius: 20;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 20;
+    -fx-padding: 8 20;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-border-width: 1;
+}
+
+.filter-chip:hover {
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #0F172A;
+    -fx-translate-y: -1;
+}
+
+.filter-chip-active {
+    -fx-background-color: linear-gradient(to right, #3B82F6, #2563EB);
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-padding: 8 20;
+    -fx-font-weight: 700;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 8, 0, 0, 3);
+}
+
+.modern-combo-box {
+    -fx-background-color: #F7FAFC;
+    -fx-background-radius: 12;
+    -fx-padding: 4 10;
+    -fx-cursor: hand;
+}
+
+
+
+
+
+
+
+
+
+
+
+.dark-theme .root-pane {
+    -fx-background-color: #0B0F19;
+
+}
+
+
+.dark-theme .modern-header {
+    -fx-background-color: rgba(15, 23, 42, 0.95);
+    -fx-border-color: transparent transparent #1E293B transparent;
+}
+
+.dark-theme .header-title {
+    -fx-text-fill: #F8FAFC;
+}
+
+.dark-theme .header-subtitle {
+    -fx-text-fill: #64748B;
+}
+
+.dark-theme .modern-search-bar {
+    -fx-background-color: #1E293B;
+}
+
+.dark-theme .search-field-transparent {
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #64748B;
+}
+
+.dark-theme .btn-icon-gray {
+    -fx-text-fill: #94A3B8;
+}
+
+
+.dark-theme .filter-chip {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: #94A3B8;
+    -fx-border-color: #334155;
+}
+
+.dark-theme .filter-chip:hover {
+    -fx-background-color: #26334D;
+    -fx-text-fill: white;
+}
+
+.dark-theme .modern-combo-box {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: white;
+    -fx-border-color: #334155;
+    -fx-border-radius: 12;
+}
+
+.dark-theme .modern-combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #1E293B;
+}
+
+
+
+
+
+.dark-theme .scroll-bar:vertical .thumb {
+    -fx-background-color: #4A5568;
+}
